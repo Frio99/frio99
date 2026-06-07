@@ -1,4 +1,4 @@
-## Hi there 👋
+## 跨境电商 + AI + Web3玩家
 
 <!--
 **Frio99/frio99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
